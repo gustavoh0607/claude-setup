@@ -1,0 +1,281 @@
+{
+  "version": 2,
+  "plugins": {
+    "superpowers@superpowers-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/superpowers-marketplace/superpowers/6.0.3",
+        "version": "6.0.3",
+        "installedAt": "2026-06-27T14:11:42.304Z",
+        "lastUpdated": "2026-06-27T14:11:42.304Z",
+        "gitCommitSha": "896224c4b1879920ab573417e68fd51d2ccc9072"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/code-review/ed404106fcd8",
+        "version": "ed404106fcd8",
+        "installedAt": "2026-06-27T14:18:40.023Z",
+        "lastUpdated": "2026-08-28T18:48:22.448Z",
+        "gitCommitSha": "5d46cde99dff8554c99989a3e417c5559ab33336"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/security-guidance/2.0.7",
+        "version": "2.0.7",
+        "installedAt": "2026-06-27T14:19:32.243Z",
+        "lastUpdated": "2026-08-13T09:40:23.076Z"
+      }
+    ],
+    "claude-mem@thedotmack": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/thedotmack/claude-mem/13.17.0",
+        "version": "13.17.0",
+        "installedAt": "2026-07-12T19:32:36.724Z",
+        "lastUpdated": "2026-08-28T23:37:19.222Z",
+        "gitCommitSha": "7a767820b544714cadb01fb38d3e13263369e2b1"
+      }
+    ],
+    "ui-ux-pro-max@ui-ux-pro-max-skill": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.6.2",
+        "version": "2.6.2",
+        "installedAt": "2026-06-27T14:28:27.101Z",
+        "lastUpdated": "2026-06-27T14:28:27.101Z",
+        "gitCommitSha": "65e23199492fa911af32d9078e627ab4de01f4c8"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/caveman/caveman/25d22f864ad6",
+        "version": "25d22f864ad6",
+        "installedAt": "2026-06-27T14:31:35.132Z",
+        "lastUpdated": "2026-06-27T14:31:35.132Z",
+        "gitCommitSha": "25d22f864ad68cc447a4cb93aefde918aa4aec9f"
+      }
+    ],
+    "impeccable@impeccable": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/impeccable/impeccable/3.8.0",
+        "version": "3.8.0",
+        "installedAt": "2026-06-28T21:43:49.750Z",
+        "lastUpdated": "2026-06-28T21:43:49.750Z",
+        "gitCommitSha": "3590bf9e37c84ecbc92f9c205ce1aebf2185a971"
+      }
+    ],
+    "taste-skill@taste-skill": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/taste-skill/taste-skill/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-28T21:43:53.795Z",
+        "lastUpdated": "2026-06-28T21:43:53.795Z",
+        "gitCommitSha": "06d6028b5c623016c59ce8536f578e5a1127b499"
+      }
+    ],
+    "ponytail@ponytail": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/ponytail/ponytail/4.8.3",
+        "version": "4.8.3",
+        "installedAt": "2026-06-28T21:45:02.259Z",
+        "lastUpdated": "2026-06-28T21:45:02.259Z",
+        "gitCommitSha": "c4d1925ae9b76a1b641877328209ad25cfeb5ef2"
+      }
+    ],
+    "swift-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/swift-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-07-17T12:38:40.767Z",
+        "lastUpdated": "2026-07-17T12:38:40.767Z"
+      }
+    ],
+    "vercel@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/vercel/0.45.1",
+        "version": "0.45.1",
+        "installedAt": "2026-08-05T20:37:47.325Z",
+        "lastUpdated": "2026-08-05T20:37:47.325Z",
+        "gitCommitSha": "19606ac163fef2f8f967fa14ae13522d68efeccd"
+      }
+    ],
+    "document-skills@anthropic-agent-skills": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/anthropic-agent-skills/document-skills/3b3fad96af16",
+        "version": "3b3fad96af16",
+        "installedAt": "2026-08-07T15:54:38.445Z",
+        "lastUpdated": "2026-08-21T23:34:35.791Z",
+        "gitCommitSha": "3b3fad96af16a10759d930941b4520ba0c40edae"
+      }
+    ],
+    "genjutsu@genjutsu": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/genjutsu/genjutsu/3.3.0",
+        "version": "3.3.0",
+        "installedAt": "2026-08-07T15:54:42.528Z",
+        "lastUpdated": "2026-08-07T15:54:42.528Z",
+        "gitCommitSha": "08a792f6403104a231fc3f9b1612577698d6e03d"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/skill-creator/ed404106fcd8",
+        "version": "ed404106fcd8",
+        "installedAt": "2026-08-07T15:54:44.525Z",
+        "lastUpdated": "2026-08-28T18:48:22.453Z",
+        "gitCommitSha": "5d46cde99dff8554c99989a3e417c5559ab33336"
+      }
+    ],
+    "mcp-server-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/ed404106fcd8",
+        "version": "ed404106fcd8",
+        "installedAt": "2026-08-07T15:54:46.527Z",
+        "lastUpdated": "2026-08-28T18:48:22.454Z",
+        "gitCommitSha": "5d46cde99dff8554c99989a3e417c5559ab33336"
+      }
+    ],
+    "audit-context-building@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/audit-context-building/2.0.0",
+        "version": "2.0.0",
+        "installedAt": "2026-08-07T15:55:20.771Z",
+        "lastUpdated": "2026-08-07T15:55:20.771Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "static-analysis@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/static-analysis/1.2.2",
+        "version": "1.2.2",
+        "installedAt": "2026-08-07T15:55:27.856Z",
+        "lastUpdated": "2026-08-07T15:55:27.856Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "differential-review@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/differential-review/1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-08-07T15:55:30.135Z",
+        "lastUpdated": "2026-08-07T15:55:30.135Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "variant-analysis@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/variant-analysis/2.0.1",
+        "version": "2.0.1",
+        "installedAt": "2026-08-07T15:55:32.264Z",
+        "lastUpdated": "2026-08-07T15:55:32.264Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "insecure-defaults@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/insecure-defaults/2.0.0",
+        "version": "2.0.0",
+        "installedAt": "2026-08-07T15:55:34.132Z",
+        "lastUpdated": "2026-08-07T15:55:34.132Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "sharp-edges@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/sharp-edges/1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-08-07T15:55:41.660Z",
+        "lastUpdated": "2026-08-07T15:55:41.660Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "supply-chain-risk-auditor@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/supply-chain-risk-auditor/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-08-07T15:55:44.795Z",
+        "lastUpdated": "2026-08-07T15:55:44.795Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "fp-check@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/fp-check/1.0.3",
+        "version": "1.0.3",
+        "installedAt": "2026-08-07T15:55:47.712Z",
+        "lastUpdated": "2026-08-07T15:55:47.712Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "semgrep-rule-creator@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/semgrep-rule-creator/1.2.2",
+        "version": "1.2.2",
+        "installedAt": "2026-08-07T15:55:50.237Z",
+        "lastUpdated": "2026-08-07T15:55:50.237Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "agentic-actions-auditor@trailofbits": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/trailofbits/agentic-actions-auditor/1.2.1",
+        "version": "1.2.1",
+        "installedAt": "2026-08-07T15:55:53.150Z",
+        "lastUpdated": "2026-08-07T15:55:53.150Z",
+        "gitCommitSha": "02b8a5eb8d107c3fefd05a0f11a871e8d4a1af1e"
+      }
+    ],
+    "warp@claude-code-warp": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-code-warp/warp/2.2.0",
+        "version": "2.2.0",
+        "installedAt": "2026-08-17T15:07:56.337Z",
+        "lastUpdated": "2026-08-17T15:07:56.337Z",
+        "gitCommitSha": "e0e18e162aa5ec97a6d4cecdf66b08b75eb1e149"
+      }
+    ],
+    "claude-code-setup@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/claude-code-setup/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-08-21T21:48:12.512Z",
+        "lastUpdated": "2026-08-21T21:48:12.512Z"
+      }
+    ],
+    "claude-security@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "$HOME/.claude/plugins/cache/claude-plugins-official/claude-security/0.10.2.3",
+        "version": "0.10.2.3",
+        "installedAt": "2026-08-21T23:33:33.425Z",
+        "lastUpdated": "2026-08-25T22:17:18.565Z"
+      }
+    ]
+  }
+}

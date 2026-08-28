@@ -1,0 +1,41 @@
+{
+  "_comment": "Copie os blocos que quiser para o seu ~/.claude.json em mcpServers. Valores PLACEHOLDER_* precisam do seu proprio token.",
+  "mcpServers": {
+    "claude-flow": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "ruflo@latest", "mcp", "start"],
+      "env": {
+        "CLAUDE_FLOW_HOOKS_ENABLED": "true",
+        "CLAUDE_FLOW_MAX_AGENTS": "15",
+        "CLAUDE_FLOW_MEMORY_BACKEND": "hybrid",
+        "CLAUDE_FLOW_MODE": "v3",
+        "CLAUDE_FLOW_TOPOLOGY": "hierarchical",
+        "npm_config_update_notifier": "false"
+      }
+    },
+    "shadcn": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    },
+    "supabase": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--project-ref=PLACEHOLDER_PROJECT_REF", "--features=database,debugging,docs"],
+      "env": { "SUPABASE_ACCESS_TOKEN": "PLACEHOLDER_SUPABASE_ACCESS_TOKEN" }
+    },
+    "n8n": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["PLACEHOLDER_PATH/n8n-mcp/dist/mcp/index.js"],
+      "env": {
+        "MCP_MODE": "stdio",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "N8N_API_URL": "PLACEHOLDER_N8N_URL",
+        "N8N_API_KEY": "PLACEHOLDER_N8N_API_KEY"
+      }
+    }
+  }
+}

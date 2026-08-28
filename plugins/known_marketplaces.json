@@ -1,0 +1,99 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-08-28T23:37:15.771Z"
+  },
+  "superpowers-marketplace": {
+    "source": {
+      "source": "github",
+      "repo": "obra/superpowers-marketplace"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/superpowers-marketplace",
+    "lastUpdated": "2026-06-27T14:11:29.098Z"
+  },
+  "thedotmack": {
+    "source": {
+      "source": "github",
+      "repo": "thedotmack/claude-mem"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/thedotmack",
+    "lastUpdated": "2026-08-28T23:37:18.943Z",
+    "autoUpdate": true
+  },
+  "ui-ux-pro-max-skill": {
+    "source": {
+      "source": "github",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/ui-ux-pro-max-skill",
+    "lastUpdated": "2026-06-27T14:28:25.890Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-06-27T14:31:33.539Z"
+  },
+  "impeccable": {
+    "source": {
+      "source": "github",
+      "repo": "pbakaus/impeccable"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/impeccable",
+    "lastUpdated": "2026-06-28T21:43:48.610Z"
+  },
+  "taste-skill": {
+    "source": {
+      "source": "github",
+      "repo": "leonxlnx/taste-skill"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/taste-skill",
+    "lastUpdated": "2026-06-28T21:43:52.882Z"
+  },
+  "ponytail": {
+    "source": {
+      "source": "github",
+      "repo": "DietrichGebert/ponytail"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/ponytail",
+    "lastUpdated": "2026-06-28T21:45:01.356Z"
+  },
+  "anthropic-agent-skills": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/skills"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/anthropic-agent-skills",
+    "lastUpdated": "2026-08-28T23:37:17.859Z"
+  },
+  "genjutsu": {
+    "source": {
+      "source": "github",
+      "repo": "AThevon/genjutsu"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/genjutsu",
+    "lastUpdated": "2026-08-07T15:54:24.012Z"
+  },
+  "trailofbits": {
+    "source": {
+      "source": "github",
+      "repo": "trailofbits/skills"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/trailofbits",
+    "lastUpdated": "2026-08-07T15:54:27.731Z"
+  },
+  "claude-code-warp": {
+    "source": {
+      "source": "github",
+      "repo": "warpdotdev/claude-code-warp"
+    },
+    "installLocation": "$HOME/.claude/plugins/marketplaces/claude-code-warp",
+    "lastUpdated": "2026-08-17T15:07:42.747Z"
+  }
+}
