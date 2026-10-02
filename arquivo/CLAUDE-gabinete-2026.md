@@ -173,7 +173,7 @@ de la, por Caddy. As Centrais que ainda nao existem serao criadas nessa maquina.
 segue onde esta: VPS `187.127.17.18` e HostGator. Acesso a ...105 e **so por chave**:
 `ssh -i ~/.ssh/id_ed25519_tozi_vps root@179.199.145.105`.
 
-**Fora do ecossistema — não criar repo nem dar push:** `selaria-santos`, `tenis-reservas`, `mesa`. O `origin` local desses já foi removido.
+**Fora do ecossistema do gabinete:** `selaria-santos`, `tenis-reservas`, `mesa` — desde 02/10/2026 moram em repos PRIVADOS da conta pessoal `gustavoh0607` (ordem dele: tudo que e dele sai do Mac antes de devolver). Nunca na org nem na `deputadoeltonia-stack`.
 
 ⚠️ **A parte de `*-portfolio` dessa regra CAIU em 20/09/2026**, por ordem dele: *"vamos precisar criar um portifolio atraente... Coloque tudo em reps do GitHub gustavo"*. O portfólio passa a ser trabalho pedido. Repos na conta pessoal **`gustavoh0607`** (não na org), nome `case-<projeto>`, clones em `~/Projetos/portfolio/`. Cada peça é **reconstrução despersonalizada por script**, nunca cópia do repo do cliente, com avaliação jurídica minha em `docs/AVALIACAO-JURIDICA.md`. Nasce **privado**: virar público é decisão dele, e enquanto não houver autorização escrita do cliente para uso em portfólio, isso fica declarado como pendência na resposta.
 
@@ -228,6 +228,10 @@ Check system-reminder tags for [INTELLIGENCE] pattern suggestions before startin
 
 **Vault:** `~/Library/CloudStorage/GoogleDrive-deputadoeltonia@gmail.com/Meu Drive/Segundo Cerebro`
 (Google Drive; sincroniza sozinho entre maquinas/pessoas com a pasta compartilhada).
+**Continua o ATIVO ate o fim do trabalho** — ordem dele em 02/10/2026: "nao pode prejudicar
+nada do fluxo de trabalho atual". Existe copia no Drive PESSOAL (`GoogleDrive-gsilva.contato0607`,
+mesmo nome); ela so se atualiza pelo `~/Projetos/claude-setup/saida/sincronizar-saida.sh`, que
+roda no fim, antes de devolver o Mac. NAO gravar direto na copia pessoal enquanto o trabalho dura.
 Atencao: acesso por caminho de arquivo direto (Read/Write) — nao ha MCP de Obsidian conectado.
 
 1. **Ler ANTES de agir.** Em qualquer tarefa que toque trabalho ja feito, consultar o
