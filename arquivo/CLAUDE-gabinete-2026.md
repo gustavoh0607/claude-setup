@@ -524,6 +524,19 @@ subir no build compartilhado e o admin do Leandro passar a ver dois blocos novos
 - Deploy continua sendo do build inteiro (nao ha como separar), mas o relato diz o que o Leandro
   passou a receber — e a resposta certa e "nada visivel".
 
+# Saida do gabinete — ordem dele em 02/10/2026
+
+O emprego no gabinete acaba e o Mac volta para eles. **Ate devolver, o trabalho segue normal**:
+"nao pode prejudicar nada do fluxo de trabalho atual, porque ainda estamos trabalhando". Vault,
+repos e regras do gabinete continuam como estao; nada de trocar caminho, conta ou configuracao
+em uso para "adiantar" a saida.
+
+- Copia pessoal de tudo: `bash ~/Projetos/claude-setup/saida/sincronizar-saida.sh` (so le o que
+  esta em uso). **Rodar no ultimo dia; devolver o Mac so com `PRONTO`.**
+- Limpar o Mac (gh pessoal, Drives pessoais, chaves) so com OK dele NA HORA.
+- Etapa 2 (plano pos-emprego) ainda nao comecou. Estado e pendencias: memoria
+  `kit-portatil-fim-do-gabinete` e nota de mesmo nome em `06 Pessoal` do vault.
+
 # Remote Control sempre desligado — ordem dele em 20/09/2026
 
 **"Deixe desligado sempre, para so quem estiver nessa maquina conseguir ver a sessao."**
