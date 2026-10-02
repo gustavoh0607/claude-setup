@@ -8,10 +8,13 @@ Feita para levantar uma conta nova do zero com o mesmo comportamento.
 | Caminho | O que é |
 |---|---|
 | `settings.json` | Hooks (11 eventos), permissões, modelo, effort, tema, e os 27 plugins habilitados + 11 marketplaces |
-| `CLAUDE.md` | Modo de trabalho: regras de código, coordenação de agentes por `SendMessage`, roteamento de swarm, memória |
-| `skills/` | 186 arquivos — skills próprias e de plugin |
+| `CLAUDE.md` | Projeto (ruflo): coordenação de agentes por `SendMessage`, roteamento de swarm — vai para `~/CLAUDE.md` |
+| `claude-global/CLAUDE.md` | **Meu modo de operar** (núcleo portátil) — vai para `~/.claude/CLAUDE.md` |
+| `arquivo/CLAUDE-gabinete-2026.md` | CLAUDE.md global completo de out/2026 (gabinete Dr Elton). Referência, não se instala |
+| `hooks/` | Hooks próprios (lembrete de sincronizar, contador de contexto) |
+| `skills/` | 889 skills (inclui as `*-automation` do Composio e as sincronizadas do claude.ai) |
 | `commands/` | 148 slash commands |
-| `agents/` | 18 definições de subagent |
+| `agents/` | 22 definições de subagent |
 | `helpers/` | Scripts de hook e statusline (`hook-handler.cjs`, `auto-memory-hook.mjs`, statusline combinada) |
 | `plugins/installed_plugins.json` | Manifesto do que instalar — não os 618 MB de clone |
 | `plugins/known_marketplaces.json` | Marketplaces de origem |
@@ -39,3 +42,12 @@ Nada de token, nada de dado, nada de contexto de trabalho antigo:
 - `plugins/cache` e `plugins/marketplaces` (618 MB) — clone dos plugins, refeito na instalação.
 
 Caminho absoluto de home virou `$HOME` em todo arquivo.
+
+## Atualizado em 02/10/2026 (fim do trabalho no gabinete)
+
+- skills, commands, agents, helpers, hooks, statusline e manifesto de plugins = estado de 02/10.
+- Caminho de home guardado como `__HOME__`; o `install.sh` troca pelo `$HOME` da máquina nova.
+- **`settings.json` continua o de 28/08** (sanitizado). O de 02/10 tem tokens e não foi exportado.
+- **Memória do projeto (227 notas), histórico de conversas e claude-mem não estão aqui**: ficam
+  no Drive pessoal (`gsilva.contato0607`), em `Meu Drive/Arquivo 2026/`.
+- Vault do Obsidian: `Meu Drive/Segundo Cerebro` no mesmo Drive.

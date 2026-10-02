@@ -3,7 +3,7 @@
 # Slug do memory/ vem do cwd; sem link, sessao dentro de um projeto nasce sem memoria.
 # Roda no SessionStart. Nunca falha, nunca imprime.
 
-HUB="$HOME/.claude/projects/$(printf "%s" "$HOME" | tr "/" "-")/memory"
+HUB="$HOME/.claude/projects/-Users-aquivaleredacao/memory"
 [ -d "$HUB" ] || exit 0
 
 D="${CLAUDE_PROJECT_DIR:-$PWD}"
