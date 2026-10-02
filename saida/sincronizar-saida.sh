@@ -64,12 +64,20 @@ for r in "$HOME"/Projetos/{mesa,selaria-santos,tenis-reservas,evento-fotos-portf
 done
 
 passo "5. Drive pessoal: espera o upload terminar (ate 30 min)"
-for i in $(seq 1 60); do
-  pend=$(find "$PESS/Segundo Cerebro" "$ARQ" -type f ! -name .DS_Store | while read -r f; do
-           xattr "$f" 2>/dev/null | grep -q drivefs.item-id || echo x; done | wc -l | tr -d ' ')
-  [ "$pend" = 0 ] && break; sleep 30
+# A fila e a do proprio Drive: item ainda nao enviado tem id "local-N" no banco da conta.
+# (A marca xattr drivefs.item-id NAO serve: arquivo trocado pelo rsync perde a marca e ela
+# nao volta, mesmo depois de subir — medido em 02/10/2026.)
+db=""
+for f in "$HOME/Library/Application Support/Google/DriveFS"/*/metadata_sqlite_db; do
+  [ "$(sqlite3 "file:$f?mode=ro" "select count(*) from items where local_title='Arquivo 2026' and is_folder=1" 2>/dev/null)" -ge 1 ] 2>/dev/null && db="$f"
 done
-[ "$pend" = 0 ] && echo "  0 pendentes: tudo no Google" || erro "$pend arquivos ainda sem subir para o Google"
+if [ -z "$db" ]; then erro "banco do Drive pessoal nao encontrado"; else
+  for i in $(seq 1 60); do
+    pend=$(sqlite3 "file:$db?mode=ro" "select count(*) from items where id like 'local-%'")
+    [ "$pend" = 0 ] && break; sleep 30
+  done
+  [ "$pend" = 0 ] && echo "  0 pendentes: tudo no Google" || erro "$pend itens ainda sem subir para o Google"
+fi
 
 printf '\n%s\n' "$([ $falhas = 0 ] && echo 'PRONTO: pode devolver o Mac.' || echo "$falhas FALHA(S) acima: NAO devolver ainda.")"
 exit $falhas
