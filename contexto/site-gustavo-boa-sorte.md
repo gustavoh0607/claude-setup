@@ -74,3 +74,5 @@ fade-in em tudo, botao magnetico, barra fixa, hora local, etc.).
 **Armadilha:** gradiente no `body` propagado para o canvas deixa faixas pretas ao rolar no painel ->
 `html{background: var(--mesa)}` solido + gradiente so no body. Detector: 2 cores literais (#e3e3dd,
 rgba(0,0,0,.28)) intencionais, documentadas no DESIGN.md.
+
+**Veredito rodada 2 (03/10 ~18h50):** revisor "fix" so por 2 itens DELE (foto em /public/foto.jpg + frente.foto; numero real do WhatsApp em dados.ts:5); as 5 correcoes minhas (placa de sombra desfocada no lugar da caixa oca, numeros maiores no verso, sombra de contato no desktop, grao fino no verde, dica espera o pouso) resolvidas; sem regressao. Verde medido +14 R acima do token nas capturas JPEG do painel: artefato de captura, nao do CSS. DESIGN.md e design.json patchados com --sombra, --grao-escuro, numeral maior. Repo em dia.
