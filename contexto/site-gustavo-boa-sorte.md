@@ -38,3 +38,14 @@ trocar a URL (og:, vcf, dados.ts). Eu NAO tenho o Netlify dele: deploy e dele ou
 **Armadilhas:** o painel do navegador nao dispara IntersectionObserver (ver
 [[intersection-observer-nao-dispara-no-painel]]); fontTools do python3 esta quebrado (x86_64) para
 GSUB/woff2; `npm create vite` em pasta nao vazia cancela sem perguntar. Ver [[perfil-pessoal-e-etapa2]].
+
+**Revisao de acabamento (agente impeccable-finish-reviewer, 03/10 ~17h):** disposicao "fix", 7
+ajustes aplicados: (1) em tela >=40rem o cartao vira cartao de verdade — palco com fundo mesa, altura
+min(100svh - 4rem, 49rem), raio 14px e sombra com deslocamento, nome 3.25rem, frase 2.25rem; (2) frente em
+dois registros: foto clamp(8.5rem,44vw,12rem) no alto, frase + botao no pe; (3) verso com numeros
+centrados entre a frase e o "Conferido"; (4) estado dos casos vira texto cinza na linha (sem chip; token
+--selo apagado); (5) silhueta provisoria aria-hidden (nao e retrato dele); (6) seed 21bf4e68 gravado em
+.impeccable/rodada-direcao.json; (7) README ja listava dados.ts + .vcf para trocar o numero. O que o
+revisor mandou MANTER: um verde so, Gloock + Hanken, listas em fio sem card, sem kicker, odometro que
+roda uma vez e trava, rubrica honesta como placeholder. Pendente de outra rodada: grao de papel como
+raster (asset, nao CSS), scrollbar sem tema.
