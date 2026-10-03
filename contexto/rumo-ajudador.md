@@ -44,8 +44,8 @@ numeradas e curtas, aqui no chat.
 - **NO AR em 03/10/2026 15h27, verificado de ponta a ponta:** planilha + Apps Script vinculado
   (conta gsilva), `instalar` ok, /start respondeu "Fechado: agora eu respondo so a voce" + ajuda.
   Primeiro `instalar` deu `Telegram deleteWebhook 404 Not Found` = TOKEN ERRADO (colou o antigo
-  ou com espaco); corrigido na propriedade. Proximo: colar o perfil, registrar o mes (salario e
-  gastos de 03/10) e as 2 metas urgentes (portfolio Guilherme; manutencao das Centrais).
+  ou com espaco); corrigido na propriedade. Proximo: colar o perfil e registrar o mes (feito na
+  mesma tarde). As metas de portfolio/manutencao NAO foram criadas: ele desistiu das duas mensagens.
   Ideia nao feita: `instalar` validar o token com getMe antes de criar gatilhos (erro mais claro).
 - **03/10 tarde: primeiros registros entraram** (salario 2500 + gastos do mes) e `/semana` funcionou
   ("deu certo a semana"). Perfil colado (A2:A16, A7 atualizada sem manutencao/autorizacao). Saldo do
