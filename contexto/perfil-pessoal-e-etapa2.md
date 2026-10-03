@@ -67,3 +67,14 @@ que entra. Custo de vida mensal: perguntado, ainda sem resposta.
   os cases seguem a AVALIACAO-JURIDICA.md de cada repo; risco 6 (titularidade, MEDIO) aceito por ele.
   Medido no doc: reconstrucao despersonalizada e "bem mais defensavel, mas nao elimina a questao".
   Pior caso realista se publicar: pedido para tirar do ar. Privado/entrevista: nada. Nao insistir.
+- **03/10: como ele se ve** — "sou desenrolado, sento em diferentes mesas e falo de diferentes
+  negocios, nao so de dev". Nao vender ele como "programador": o ativo e circular em varios
+  negocios; a tecnologia e o que ele leva para cada mesa.
+- **03/10: site pessoal — so AVALIAR, nao fazer** ("nao e pra fazer, so avaliar primeiro"; "voce
+  que guia"). Medido: nenhum site dele no ar (gustavoh0607.github.io 404), todos os projetos bons em
+  repo privado, unico sistema dele no ar = galindopro.netlify.app (200). 74-79% das pequenas
+  empresas usam WhatsApp, 47% sem site (Cetic). Minha avaliacao: compensa como CARTAO DE VISITA
+  (uma pagina "Gustavo", uma promessa — tecnologia para o seu negocio —, provas de nichos
+  diferentes, botao do WhatsApp; R$0 no Netlify; o link que ele manda depois da mesa). Nao gera
+  cliente sozinho; o gargalo e prospectar. Fora: dominio pago, SEO, casos do gabinete publicos,
+  pagina do produto de vereador. Fazer antes de devolver o Mac, SO quando ele mandar.

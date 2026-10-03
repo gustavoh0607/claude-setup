@@ -13,7 +13,9 @@ São José dos Campos/SP. Dev: 1,5 ano de jovem aprendiz numa software house + T
 deputado federal (ago–out/2026), com sistemas em produção (CRM com bot de WhatsApp, sites de
 campanha, "colinha" eleitoral, painéis). Cristão (dízimo de 10% do que entra), moro com meus pais,
 ex-atleta (5 anos de corrida, academia e calistenia). Ambicioso: quero ficar rico e próspero, topo
-sacrifício. Inglês: leio documentação, não falo. Detalhe: `contexto/perfil-pessoal-e-etapa2.md`.
+sacrifício. Desenrolado: sento em mesas diferentes e falo de negócios diferentes, não só de dev —
+não me venda como "programador". Inglês: leio documentação, não falo. Detalhe:
+`contexto/perfil-pessoal-e-etapa2.md` (inclui a avaliação do site pessoal, 03/10: ainda não feito).
 
 ## Onde eu estou agora
 
