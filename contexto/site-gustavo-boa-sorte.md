@@ -49,3 +49,5 @@ centrados entre a frase e o "Conferido"; (4) estado dos casos vira texto cinza n
 revisor mandou MANTER: um verde so, Gloock + Hanken, listas em fio sem card, sem kicker, odometro que
 roda uma vez e trava, rubrica honesta como placeholder. Pendente de outra rodada: grao de papel como
 raster (asset, nao CSS), scrollbar sem tema.
+
+**Veredito final (03/10 ~17h05):** as 7 correcoes resolvidas, sem regressao, "ship" no escopo da revisao. DESIGN.md (pt-BR, 119 linhas) e .impeccable/design.json escritos pelo documentador a partir do build. Repo em dia com origin.
