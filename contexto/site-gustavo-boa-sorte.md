@@ -51,3 +51,26 @@ roda uma vez e trava, rubrica honesta como placeholder. Pendente de outra rodada
 raster (asset, nao CSS), scrollbar sem tema.
 
 **Veredito final (03/10 ~17h05):** as 7 correcoes resolvidas, sem regressao, "ship" no escopo da revisao. DESIGN.md (pt-BR, 119 linhas) e .impeccable/design.json escritos pelo documentador a partir do build. Repo em dia com origin.
+
+**Rodada 2 — revisao optica + movimento (03/10, pedido dele: "revise na visao optica, adicione
+animacoes para dar vida, pegue referencias, deixe moderno e inovador").** Workflow de 15 agentes
+(4 pesquisadores de referencia, 4 criticos opticos, 3 propostas, 3 juizes, 1 sintese) -> plano de 24
+itens em `.impeccable/revisao-optica-resultado.json` (17 referencias com URL: Leo Parpeix "cover",
+Codrops sticky, Scroll Flip, Pokemon Cards CSS, Grainy Gradients, Stripe Press, Emil Kowalski x3,
+Rauno x2, Family Values, Gil Huybrecht, Minh Pham, WebKit 26, Tuts+ SVG signature). Vencedora:
+"Papel na mao — o cartao como objeto impresso" (4 verbos: pousar, virar, assentar, guardar).
+Implementado: grao de papel por feTurbulence (.06); cartao com recuo de 0.5rem, raio 14px e fio
+interno no celular, 55x90 na mesa sangrada no desktop; `.pouso` com 2 sombras (repouso/levantada, via
+--alt = sin(f*pi)); cartao levanta (-8px, scale .965) ao virar; luz no lado que recua + faixa de
+reflexo presa ao scroll; pouso de 700ms ao carregar (espera fontes, cancela se ja rolou); palco 330svh
+com margin-bottom -100svh: virada nos 35% (VIRADA), verso parado 50svh, `.capa` (z-index 2, topo
+arredondado) cobre o cartao; odometro parte em p>0.19 (verso >90 graus), numeros 10.055/10/6, `.tira{width:0}`
+corrige largura das colunas; verso: frase por clip-path -> numeros rodam em musgo e assentam em papel ->
+"Conferido" por ultimo; dica surge a 1,2s e a seta acena 2x; destaque .35->1 por useEntra; rubrica em
+Mrs Saint Delafield (subset de 9 glifos via Google Fonts `text=`); botao 80/240ms; escala tipografica
+unificada (h2 maior que destaque; listas em Gloock); silhueta provisoria REMOVIDA (foto: ''); botao
+alinhado a esquerda, mesma peca nas duas pontas. Descartado com motivo no JSON (mascara por palavra,
+fade-in em tudo, botao magnetico, barra fixa, hora local, etc.).
+**Armadilha:** gradiente no `body` propagado para o canvas deixa faixas pretas ao rolar no painel ->
+`html{background: var(--mesa)}` solido + gradiente so no body. Detector: 2 cores literais (#e3e3dd,
+rgba(0,0,0,.28)) intencionais, documentadas no DESIGN.md.
