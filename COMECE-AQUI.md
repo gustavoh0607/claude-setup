@@ -93,7 +93,7 @@ nos commits). Google pessoal: **gsilva.contato0607@gmail.com**. As contas do gab
    até dar PRONTO (se já devolvi, isso já foi feito).
 1. 2FA no GitHub até **22/10/2026** (o GitHub passa a exigir de todas as contas).
 2. Primeiro cliente de sistema para pequeno negócio (prospecção ainda não começou).
-   2a. Site pessoal: mandar foto 3:4, número do WhatsApp e a rubrica "Boa Sorte" à mão; publicar no meu Netlify.
+   2a. Site pessoal (3 rodadas em 03/10, revisado): mandar foto 3:4 (900×1200, cabeça e ombros, queixo a ~55%, três-quartos, luz natural), número do WhatsApp e a rubrica "Boa Sorte" à mão; publicar no meu Netlify. A foto que está no projeto é de banco, de outra pessoa: nunca publicar.
 3. Inglês falado diário (app do Gemini em voz) e registrar no Rumo.
 4. Aos 18 (06/07/2027): chave do Gemini no Rumo, Wise, ME no Simples se o faturamento pagar o
    contador, vagas remotas.

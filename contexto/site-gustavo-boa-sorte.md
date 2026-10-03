@@ -96,3 +96,5 @@ Retrato PROVISORIO = foto de banco (Pexels 614810, outra pessoa) em public/foto.
 (.gitignore) — nunca publicar como dele. Medido no painel: ponteiro inclina (rotateX 2.74, rotateY 3.58)
 e volta a 0; sensor nao testavel aqui (painel e WebKit com requestPermission). Armadilha:
 `Math.tanh(-0)` devolve -0 e `assert.equal(-0, 0)` do node:assert/strict falha -> `|| 0`.
+
+**Veredito rodada 3 (03/10 ~19h25):** revisor: "le como cartao editorial de homem de negocios, nao santinho nem demo". 2 correcoes minhas resolvidas (laco do sensor para quando a inclinacao desliga: `peso > 0 &&`; --foco desktop 50% 55%). Pendente SO dele: numero do WhatsApp (dados.ts:5) e foto real (public/foto.jpg + knobs). Disclosure: iPhone nao inclina (decisao: evitar dialogo de permissao). DESIGN.md/design.json da rodada 3 escritos pelo documentador. Repo em dia.
