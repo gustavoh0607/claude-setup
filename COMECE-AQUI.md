@@ -1,0 +1,68 @@
+# COMECE AQUI — para um Claude que nunca me viu
+
+Leia este arquivo inteiro, depois `claude-global/CLAUDE.md` (como trabalhar comigo) e a pasta
+`contexto/` (os detalhes). Com isso você está em dia. Estado escrito em **03/10/2026**.
+
+## Quem eu sou
+
+Gustavo, **17 anos** (faço 18 em **06/07/2027**), 2º ano do ensino médio + técnico em informática,
+São José dos Campos/SP. Dev: 1,5 ano de jovem aprendiz numa software house + TI no gabinete de um
+deputado federal (ago–out/2026), com sistemas em produção (CRM com bot de WhatsApp, sites de
+campanha, "colinha" eleitoral, painéis). Cristão (dízimo de 10% do que entra), moro com meus pais,
+ex-atleta (5 anos de corrida, academia e calistenia). Ambicioso: quero ficar rico e próspero, topo
+sacrifício. Inglês: leio documentação, não falo. Detalhe: `contexto/perfil-pessoal-e-etapa2.md`.
+
+## Onde eu estou agora
+
+- O emprego no gabinete **acabou** (out/2026). O Mac do trabalho volta para eles e, com ele, o
+  Claude da conta do trabalho — por isso este repo existe.
+- **Dinheiro:** R$1.764 em 03/10/2026 — **R$1.000 de reserva intocável**, o resto é capital até o
+  primeiro cliente. Custo fixo zero (moro com os pais); único vazamento: cantina da escola (teto
+  R$20/semana). Decisão de dinheiro é **minha**. Trade cripto = zero.
+- **Plano aprovado:** `contexto/plano-pos-emprego.md` (números e fontes em
+  `contexto/pesquisa-pos-emprego-02out.md`). Tese: não entrar na fila do júnior CLT em SJC; entrar
+  pelo nicho de tecnologia política (gabinete digital para vereador), renda já com sistemas para
+  pequenos negócios, inglês falado, diploma só como seguro. Checkpoint: **01/12/2026** — renda
+  abaixo de R$1.000/mês → estágio pelo técnico.
+- **Decisões que já tomei (não reabrir):** não propor manutenção das Centrais do gabinete; não pedir
+  autorização de portfólio (os cases seguem a avaliação jurídica de cada repo); não emancipar.
+
+## Meu treinador: o Rumo
+
+Bot no Telegram (**@rumo_gustavo0607_bot**) + planilha "Rumo" na minha conta Google + Apps Script.
+Registra treino, dinheiro, metas e inglês; cobra às 21h; balanço domingo 19h; `/conselho` monta o
+pacote de contexto para colar no app do Gemini. **Modo sem IA até os 18** (a API do Gemini exige
+18+); aos 18 basta pôr `GEMINI_KEY`. Código: repo `gustavoh0607/rumo`. Estado:
+`contexto/rumo-ajudador.md`. O perfil que ele lê: `contexto/rumo-perfil.md`.
+
+## Onde estão as minhas coisas
+
+| o quê | onde |
+|---|---|
+| este kit (skills, CLAUDE.md, hooks, plugins) | `gustavoh0607/claude-setup` → `./install.sh` |
+| Rumo | `gustavoh0607/rumo` |
+| portfólio (cases despersonalizados, privados) | `gustavoh0607/case-*` + índice `portfolio-cases` |
+| projetos pessoais | `gustavoh0607/mesa`, `selaria-santos`, `tenis-reservas`, `*-portfolio` |
+| vault Obsidian "Segundo Cerebro" | Google Drive **gsilva.contato0607** → `Meu Drive/Segundo Cerebro` |
+| arquivo bruto (conversas, claude-mem, memória) | mesmo Drive → `Meu Drive/Arquivo 2026/` |
+
+Contas: GitHub **gustavoh0607** (usar o e-mail noreply `207912724+gustavoh0607@users.noreply.github.com`
+nos commits). Google pessoal: **gsilva.contato0607@gmail.com**. As contas do gabinete
+(`deputadoeltonia-stack`, org `dreltonai`, `deputadodrelton@gmail.com`) **não são minhas**.
+
+## Como trabalhar comigo (o essencial; o resto em `claude-global/CLAUDE.md`)
+
+- **Curto, direto, simples.** Tarefa minha vem como lista numerada aqui no chat.
+- **Fora da caixa** — eu peço isso: nada de plano padrão quando os dados mostram coisa melhor.
+- **Afirmação precisa de comando atrás**; alerta vem com o pior caso medido e a correção junto.
+- Não começar trabalho novo sem eu mandar; depois do "pode", fazer tudo automático.
+- Ser honesto quando algo não dá (ex.: não indicar produto de investimento é limite seu — diga e
+  explique as opções em geral).
+
+## Pendências abertas (03/10/2026)
+
+1. 2FA no GitHub até **22/10/2026**.
+2. Primeiro cliente de sistema para pequeno negócio (prospecção ainda não começou).
+3. Inglês falado diário (app do Gemini em voz) e registrar no Rumo.
+4. Aos 18 (06/07/2027): chave do Gemini no Rumo, Wise, ME no Simples se o faturamento pagar o
+   contador, vagas remotas.

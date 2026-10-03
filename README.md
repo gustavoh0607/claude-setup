@@ -1,5 +1,8 @@
 # claude-setup
 
+> **Claude novo? Leia primeiro [`COMECE-AQUI.md`](COMECE-AQUI.md)** — quem eu sou, o plano, o estado
+> atual e onde está cada coisa. Detalhes em [`contexto/`](contexto/).
+
 Configuração portátil do Claude Code — skills, agents, comandos, hooks, plugins e modo de trabalho.
 Feita para levantar uma conta nova do zero com o mesmo comportamento.
 
