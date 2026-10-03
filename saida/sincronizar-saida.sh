@@ -55,7 +55,7 @@ grep -rlI "$HOME" "$KIT" --exclude-dir=.git | while read -r f; do perl -pi -e "s
   echo "  $(git status -sb | head -1)" ) || erro "kit: commit/push"
 
 passo "4. repos pessoais: nada pode ficar so neste Mac"
-for r in "$HOME"/Projetos/{mesa,selaria-santos,tenis-reservas,evento-fotos-portfolio,evento-presentes-portfolio,sistema-rotas-portfolio,claude-setup} "$HOME"/Projetos/portfolio/case-* "$HOME"/Projetos/portfolio/hub; do
+for r in "$HOME"/Projetos/{mesa,selaria-santos,tenis-reservas,evento-fotos-portfolio,evento-presentes-portfolio,sistema-rotas-portfolio,claude-setup,rumo} "$HOME"/Projetos/portfolio/case-* "$HOME"/Projetos/portfolio/hub; do
   [ -d "$r/.git" ] || continue
   sujo=$(git -C "$r" status --porcelain | wc -l | tr -d ' ')
   git -C "$r" push -q origin --all 2>/dev/null
