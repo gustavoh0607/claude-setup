@@ -48,7 +48,7 @@ cp "$HOME/.claude/plugins/installed_plugins.json" "$HOME/.claude/plugins/known_m
 cp "$HOME/.claude/CLAUDE.md" "$KIT/arquivo/CLAUDE-gabinete-2026.md"
 # contexto pessoal para um Claude novo (so notas minhas, nunca as do gabinete; segredo tarjado)
 MEM="$HOME/.claude/projects/-Users-aquivaleredacao/memory"
-for n in perfil-pessoal-e-etapa2 pesquisa-pos-emprego-02out rumo-ajudador kit-portatil-fim-do-gabinete \
+for n in perfil-pessoal-e-etapa2 pesquisa-pos-emprego-02out rumo-ajudador kit-portatil-fim-do-gabinete site-gustavo-boa-sorte \
          portfolio-despersonalizado plano-capital-17-anos plano-boi-brazopolis-2027 selaria-santos-venda \
          projeto-tenis-reservas projeto-mesa-trade-cripto trade-formato-resposta-curta \
          trade-sem-garantia-lucro-maximo responder-curto-e-simples drive-marca-upload-xattr-mente; do

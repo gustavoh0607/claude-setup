@@ -1,0 +1,40 @@
+---
+name: site-gustavo-boa-sorte
+description: "Site pessoal dele (gustavoh0607/gustavo-boa-sorte): primeiro modelo pronto em 03/10/2026, identidade cartao de visita, o que falta dele antes de publicar"
+metadata:
+  type: project
+---
+
+**Pedido (03/10/2026):** "pode fazer o primeiro modelo"; antes, "voce que tem que avaliar qual a melhor
+cara" — a direcao e minha, ele aprova. Nome publico **Gustavo Boa Sorte**. React (escolha dele).
+
+**Onde:** repo PRIVADO `gustavoh0607/gustavo-boa-sorte`, clone `~/Projetos/gustavo-boa-sorte`.
+Vite + React + TS, sem outra dependencia. `npm test` (node:test, 3 testes da logica pura), `npm run
+build`, `npm run og`. Preview no painel: launch `gustavo-boa-sorte` (porta 5173). Processo de design:
+skill impeccable (PRODUCT.md, surface brief em `.impeccable/surfaces/src-app-tsx.md`, seed 21bf4e68,
+direcao = meu pick "cartao de visita").
+
+**Identidade:** papel #FAFAF8, tinta #131715, verde-garrafa #163D2E, musgo #9DB3A6, fio #DCDED8;
+Gloock (nome, titulos, numeros) + Hanken Grotesk (texto); rubrica provisoria = fonte Nothing You
+Could Do. Fontes auto-hospedadas em `public/fonts/`. Sem kicker (banido pelo craft floor), sem cards,
+sem dourado, sem country.
+
+**Estrutura:** frente (retrato 3:4, nome, linha, frase, botao WhatsApp com "Vi sua pagina", Salvar
+contato = .vcf, dica "Role para virar") -> palco de 250svh: o cartao vira nos primeiros 65% do curso
+(rotateY no rolar, rAF, sem IntersectionObserver) -> verso verde: "Boa Sorte e o sobrenome. O resto e
+trabalho." + 3 numeros em odometro (tira 0-9 x2, trava com cubic-bezier(.16,.84,.24,1), coluna com
+largura do digito final + clip-path) -> historia ("Eleicao nao adia.") -> o que faco (3 resultados) ->
+mesas (tenis / selaria / campanhas, com estado) -> convite de socio (faixa verde) -> rubrica que se
+escreve (clip-path) + "Palavra dada, prazo cumprido." + botao de novo. prefers-reduced-motion: tudo
+estatico, frente e verso empilhados.
+
+**Numeros do verso (medidos 03/10):** 10 = enderecos distintos com HTTP 200; 6 = candidatos
+atendidos; 10.055 = passageiros de uma Central em 26/09. Fonte na tabela do README. Nao inventar.
+
+**Falta dele antes de publicar:** foto 3:4, numero do WhatsApp (placeholder 5512999999999 no
+dados.ts e no .vcf), rubrica a mao (vira SVG tracado). Publicar = arrastar `dist/` no Netlify dele e
+trocar a URL (og:, vcf, dados.ts). Eu NAO tenho o Netlify dele: deploy e dele ou com ele na hora.
+
+**Armadilhas:** o painel do navegador nao dispara IntersectionObserver (ver
+[[intersection-observer-nao-dispara-no-painel]]); fontTools do python3 esta quebrado (x86_64) para
+GSUB/woff2; `npm create vite` em pasta nao vazia cancela sem perguntar. Ver [[perfil-pessoal-e-etapa2]].

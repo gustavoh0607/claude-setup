@@ -51,6 +51,7 @@ conversas antigas) mora no meu Google Drive — conecte o Drive ou me peça para
 |---|---|
 | este kit (skills, CLAUDE.md, hooks, plugins) | `gustavoh0607/claude-setup` → `./install.sh` |
 | Rumo | `gustavoh0607/rumo` |
+| meu site pessoal (cartão de visita, 1º modelo 03/10) | `gustavoh0607/gustavo-boa-sorte` → `contexto/site-gustavo-boa-sorte.md` |
 | portfólio (cases despersonalizados, privados) | `gustavoh0607/case-*` + índice `portfolio-cases` |
 | projetos pessoais | `gustavoh0607/mesa`, `selaria-santos`, `tenis-reservas`, `*-portfolio` |
 | vault Obsidian "Segundo Cerebro" | Google Drive **gsilva.contato0607** → `Meu Drive/Segundo Cerebro` |
@@ -77,6 +78,7 @@ nos commits). Google pessoal: **gsilva.contato0607@gmail.com**. As contas do gab
 | `perfil-pessoal-e-etapa2.md` | **VALE** — quem eu sou + decisões em ordem de data (a mais nova manda: a manutenção das Centrais foi proposta em 02/10 e descartada em 03/10) |
 | `pesquisa-pos-emprego-02out.md` | **VALE** — os números e fontes por trás do plano |
 | `rumo-ajudador.md`, `rumo-perfil.md` | **VALE** — o Rumo e o texto que ele lê |
+| `site-gustavo-boa-sorte.md` | **VALE** — meu site (nome público Gustavo Boa Sorte); falta foto, WhatsApp e rubrica para publicar |
 | `kit-portatil-fim-do-gabinete.md`, `drive-marca-upload-xattr-mente.md` | **VALE** — como saí do gabinete sem perder nada |
 | `portfolio-despersonalizado.md` | **VALE** — método dos cases (sem pedir autorização: decisão minha) |
 | `responder-curto-e-simples.md` | **VALE** — como falar comigo |
@@ -91,6 +93,7 @@ nos commits). Google pessoal: **gsilva.contato0607@gmail.com**. As contas do gab
    até dar PRONTO (se já devolvi, isso já foi feito).
 1. 2FA no GitHub até **22/10/2026** (o GitHub passa a exigir de todas as contas).
 2. Primeiro cliente de sistema para pequeno negócio (prospecção ainda não começou).
+   2a. Site pessoal: mandar foto 3:4, número do WhatsApp e a rubrica "Boa Sorte" à mão; publicar no meu Netlify.
 3. Inglês falado diário (app do Gemini em voz) e registrar no Rumo.
 4. Aos 18 (06/07/2027): chave do Gemini no Rumo, Wise, ME no Simples se o faturamento pagar o
    contador, vagas remotas.

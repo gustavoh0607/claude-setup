@@ -78,3 +78,21 @@ que entra. Custo de vida mensal: perguntado, ainda sem resposta.
   diferentes, botao do WhatsApp; R$0 no Netlify; o link que ele manda depois da mesa). Nao gera
   cliente sozinho; o gargalo e prospectar. Fora: dominio pago, SEO, casos do gabinete publicos,
   pagina do produto de vereador. Fazer antes de devolver o Mac, SO quando ele mandar.
+- **03/10: "sou um homem de negocios"** — site so depois de PROJETAR a imagem: "estruturar de acordo
+  com minha imagem, com o que eu tenho que passar". Projeto em andamento (brainstorming, uma pergunta
+  por vez); nada de codigo.
+- **03/10: projeto do site APROVADO** (rascunho visual pedido; nada vai ao ar): sobrio com
+  assinatura, prova = experiencia de campanha SEM nome de politico, historia "eleicao nao adia",
+  uma pagina mobile, um botao WhatsApp com "Vi sua pagina", sem idade escrita. **Country NAO e a
+  imagem** ("nao precisa focar no lance country, isso e amor pessoal") -> assinatura sem couro.
+- **03/10: nome publico = "Gustavo Boa Sorte"** (sobrenome da mae e do avo; Instagram e WhatsApp ja
+  usam; vai ao cartorio incluir). Tem foto boa. Quer o site em **React** ("html e css e muito basico").
+- **03/10: "voce que tem que avaliar qual a melhor cara, para de ser burro"** — NAO devolver cardapio
+  de direcoes visuais para ele escolher; eu decido, com o porque ligado ao que ele disse, e ele aprova.
+  Identidade que eu decidi (aguardando aprovacao): mundo "cartao de visita" (frente papel #FAFAF8,
+  verso verde-garrafa #163D2E, tinta #131715, musgo #9DB3A6; contraste 17,3/11,5/6,9/5,4:1);
+  fontes Gloock (nome, titulos, numeros) + Hanken Grotesk (texto, botoes); frase-ponte "Boa Sorte e o
+  sobrenome. O resto e trabalho."; movimento em 3 momentos (cartao vira, numeros rolam e travam,
+  rubrica "Boa Sorte" a mao se desenha no fim = regra do pico e do fim); previa do link no WhatsApp =
+  frente do cartao; "Salvar contato" (vCard). Sem dourado (jovem + dourado = guru). Rubrica de marca
+  NUNCA e a assinatura do RG. Projeto em ~/Projetos/gustavo-boa-sorte (PRODUCT.md), sem codigo.
