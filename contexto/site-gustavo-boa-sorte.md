@@ -76,3 +76,23 @@ fade-in em tudo, botao magnetico, barra fixa, hora local, etc.).
 rgba(0,0,0,.28)) intencionais, documentadas no DESIGN.md.
 
 **Veredito rodada 2 (03/10 ~18h50):** revisor "fix" so por 2 itens DELE (foto em /public/foto.jpg + frente.foto; numero real do WhatsApp em dados.ts:5); as 5 correcoes minhas (placa de sombra desfocada no lugar da caixa oca, numeros maiores no verso, sombra de contato no desktop, grao fino no verde, dica espera o pouso) resolvidas; sem regressao. Verde medido +14 R acima do token nas capturas JPEG do painel: artefato de captura, nao do CSS. DESIGN.md e design.json patchados com --sombra, --grao-escuro, numeral maior. Repo em dia.
+
+**Rodada 3 — "ousada" (03/10, ~19h-20h).** Ele: "essa e sua v final? Eu vi voce abrindo um monte de
+site com o ux top" -> escolheu "rodada ousada ja; so a foto que eu te mando depois". Workflow de 6
+agentes (3 propostas: retrato como cartao / na mao / cartaz; 2 juizes; sintese) -> plano de 14 itens em
+`.impeccable/rodada-ousada-resultado.json`. Vencedora "O retrato e o cartao". Implementado: retrato
+3:4 em tinta P&B (grayscale+contrast .9+brightness 1.05, grao por cima, NUNCA duotone/verde) ocupando
+50% da frente (64% desktop), revelado por clip-path ao carregar; bloco de texto no pe pinta um veu de
+papel (gradiente ate papel em 6.5rem) e o nome nasce dele em cartaz (clamp(3.25rem,17vw,4.75rem), 2
+linhas via `nomeLinhas`); 3 knobs so em .frente: --retrato-alt/--veu/--foco (valores da foto real em
+comentario); espessura: faces translateZ(2px) + 2 `.borda` de 4px a +-90 graus; inclinacao "na mao":
+`inclina.ts` (MORTA 1 grau, SATURA 14, tanh, base deriva em 3s nos 2 eixos, 4 testes) + rAF unico:
+DeviceOrientation so no Android (iOS exige requestPermission = dialogo do sistema, fora por decisao),
+ponteiro no desktop (tanh do offset), +-5/6 graus celular, 4/5 desktop, tau 80ms, desliga nos 5%
+iniciais do scroll, reset em visibilitychange; pseudos consomem --ix/--iy/--inc/--brilho (reflexo e
+placa de sombra escorregam para o lado oposto); placa de sombra estreita 85% a 90 graus; odometro
+min(calc((100vw - 4rem)/3.6), 6rem) (10.055 na largura do verso); @media (max-height:700px).
+Retrato PROVISORIO = foto de banco (Pexels 614810, outra pessoa) em public/foto.jpg, FORA do git
+(.gitignore) — nunca publicar como dele. Medido no painel: ponteiro inclina (rotateX 2.74, rotateY 3.58)
+e volta a 0; sensor nao testavel aqui (painel e WebKit com requestPermission). Armadilha:
+`Math.tanh(-0)` devolve -0 e `assert.equal(-0, 0)` do node:assert/strict falha -> `|| 0`.
